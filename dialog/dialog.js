@@ -6,7 +6,6 @@
 
 "use strict";
 
-const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 const mode = params.get("mode"); // "filter" | "blacklist"
 const messageIds = (params.get("messageIds") || params.get("messageId") || "")

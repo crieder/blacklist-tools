@@ -422,16 +422,16 @@ this.spamFilterEditor = class extends ExtensionCommon.ExtensionAPI {
           return exists;
         },
 
+        async selfTest() {
+          return runSelfTest();
+        },
+
         /**
          * Setzt Hilfe-Tooltips auf die gerade angezeigten Menüeinträge des Add-ons.
          * Die menus-API kennt keine Tooltips; die Einträge tragen die ID
          * "<widgetId>-menuitem-_<menuItemId>" (ext-menus.js) und liegen je nach
          * Menü im Hauptfenster, in about:3pane oder in about:message.
          */
-        async selfTest() {
-          return runSelfTest();
-        },
-
         async setMenuTooltips(tooltips) {
           const prefix = `${ExtensionCommon.makeWidgetId(context.extension.id)}-menuitem-_`;
           const documents = [];

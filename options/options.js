@@ -4,7 +4,6 @@
 
 "use strict";
 
-const $ = id => document.getElementById(id);
 // ispPassword wird nicht in storage.local gespeichert, sondern in der Passwortverwaltung.
 const TEXT_FIELDS = ["filterAccountId", "filterName", "ispUrl", "ispAuthMode", "ispUser", "ispBlacklistType", "ispMailbox", "ispClientId"];
 const CHECK_FIELDS = ["hideNativeJunkButton", "markAfterFilter", "spamMarkRead", "spamMoveToJunk", "markAfterBlacklist", "debugLog"];

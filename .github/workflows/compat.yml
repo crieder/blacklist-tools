@@ -16,6 +16,11 @@ on:
 permissions:
   contents: read
 
+# Push und Pull Request desselben Branches laufen nicht doppelt.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.head_ref || github.ref_name }}
+  cancel-in-progress: true
+
 jobs:
   selftest:
     name: Self-test (${{ matrix.channel }})
@@ -25,7 +30,8 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        channel: [esr, release, beta, nightly]
+        # Beta und Nightly sind Frühwarnung: nur zeitgesteuert und von Hand.
+        channel: ${{ fromJSON(contains(fromJSON('["schedule","workflow_dispatch"]'), github.event_name) && '["esr","release","beta","nightly"]' || '["esr","release"]') }}
     steps:
       - uses: actions/checkout@v7
 

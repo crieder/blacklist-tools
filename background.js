@@ -95,23 +95,27 @@ async function runSelfTest() {
   } catch (e) {
     report = { ok: false, failed: ["experiment"], results: { experiment: String(e?.message || e) }, thunderbird: "?" };
   }
-  const { selfTestWarned } = await browser.storage.local.get("selfTestWarned");
+  const { selfTest, selfTestWarned } = await browser.storage.local.get(["selfTest", "selfTestWarned"]);
+  if (report.ok) {
+    // Nur schreiben, wenn ein alter Fehler-Hinweis zu löschen ist.
+    if (selfTest) await browser.storage.local.remove("selfTest");
+    return;
+  }
   await browser.storage.local.set({ selfTest: report });
-  if (!report.ok) {
-    console.warn("Blacklist-Tools: self-test failed", report);
-    if (selfTestWarned !== report.thunderbird) {
-      await notify(t("extensionName"), t("selfTestFailed", report.thunderbird, report.failed.join(", ")));
-      await browser.storage.local.set({ selfTestWarned: report.thunderbird });
-    }
+  console.warn("Blacklist-Tools: self-test failed", report);
+  if (selfTestWarned !== report.thunderbird) {
+    await notify(t("extensionName"), t("selfTestFailed", report.thunderbird, report.failed.join(", ")));
+    await browser.storage.local.set({ selfTestWarned: report.thunderbird });
   }
 }
 
 async function init() {
-  await runSelfTest();
+  // Läuft parallel und hält Menüs und Spam-Button nicht auf.
+  const selfTest = runSelfTest().catch(e => console.error("Blacklist-Tools: self-test error", e));
   await migrateIspPassword().catch(e => console.error("Blacklist-Tools: password migration failed", e));
-  await registerSelectionScript();
   await createMenus();
   await applyJunkButtonSetting();
+  await selfTest;
 }
 
 browser.runtime.onInstalled.addListener(init);

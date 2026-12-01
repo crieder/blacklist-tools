@@ -6,7 +6,6 @@
 
 "use strict";
 
-const $ = id => document.getElementById(id);
 const params = new URLSearchParams(location.search);
 const typeLabel = type => (type === "recipient" ? t("typeRecipient") : type === "sender" ? t("typeSender") : type);
 
