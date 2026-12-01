@@ -1,8 +1,8 @@
 # Datenschutzerklärung – Blacklist-Tools
 
-Stand: 12.11.2026
+Stand: 01.12.2026
 
-Anbieter: Carsten Rieder, Software.Solutions.ForYou.at ([Impressum](https://software.solutions.foryou.at/impressum/)), E-Mail: office@software.solutions.foryou.at
+Verantwortlicher: Carsten Rieder, Software.Solutions.ForYou.at, Fischlstraße 61, 9020 Klagenfurt, Österreich. Die E-Mail-Adresse und weitere Kontaktwege findest Du im [Impressum](https://software.solutions.foryou.at/impressum/).
 
 **Das Add-on sammelt keine Daten und sendet nichts an uns oder an Dritte.** Es gibt keine Statistik, keine Telemetrie und keine eigenen externen Dienste. Personenbezogene Daten, die Du mit dem Add-on bearbeitest (etwa Absenderadressen in Deinen Mails), verarbeiten wir nicht; nutzt Du es beruflich, bist Du dafür selbst verantwortlich.
 
@@ -19,7 +19,7 @@ Nur wenn Du die optionale ISPConfig-Funktion einrichtest, und nur an **die von D
 Das Add-on wird von GitHub (Microsoft, USA) heruntergeladen, und Thunderbird ruft die Update-Information regelmäßig von GitHub ab (`raw.githubusercontent.com`). GitHub erhält dabei Deine IP-Adresse; es gelten die Datenschutzhinweise von GitHub, die auch die Übermittlung in die USA regeln (u. a. EU-US Data Privacy Framework). Das Add-on selbst überträgt dabei keine Daten.
 
 ## Kontakt und Deine Rechte
-Wenn Du uns schreibst, verarbeiten wir Deine Nachricht und E-Mail-Adresse, um zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO), und löschen sie, wenn die Anfrage erledigt ist und keine Aufbewahrungspflicht besteht. **Beiträge in öffentlichen GitHub-Issues sind für alle sichtbar; bitte schreibe dort keine personenbezogenen Daten.** Du hast die Rechte nach Art. 15–21 DSGVO (Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch), soweit wir Daten über Dich haben; schreib an die obige E-Mail-Adresse. Beschwerde: Österreichische Datenschutzbehörde, www.dsb.gv.at. Für die Website selbst gilt die [Datenschutzerklärung der Website](https://software.solutions.foryou.at/datenschutz/).
+Wenn Du uns schreibst, verarbeiten wir Deine Nachricht und E-Mail-Adresse, um zu antworten (Art. 6 Abs. 1 lit. b oder f DSGVO), und löschen sie, wenn die Anfrage erledigt ist und keine Aufbewahrungspflicht besteht. **Beiträge in öffentlichen GitHub-Issues sind für alle sichtbar; bitte schreibe dort keine personenbezogenen Daten.** Du hast die Rechte nach Art. 15–21 DSGVO (Auskunft, Berichtigung, Löschung, Einschränkung, Übertragbarkeit, Widerspruch), soweit wir Daten über Dich haben. Schreib uns dazu an die oben genannte Anschrift oder an die E-Mail-Adresse im [Impressum](https://software.solutions.foryou.at/impressum/). Beschwerde: Österreichische Datenschutzbehörde, www.dsb.gv.at. Für die Website selbst gilt die [Datenschutzerklärung der Website](https://software.solutions.foryou.at/datenschutz/).
 
 *English version below.*
 
@@ -28,9 +28,9 @@ Wenn Du uns schreibst, verarbeiten wir Deine Nachricht und E-Mail-Adresse, um zu
 *Translation for information only. The German version is legally binding.*
 
 # Privacy Policy – Blacklist-Tools
-As of: 12 Nov 2026
+As of: 1 Dec 2026
 
-Provider: Carsten Rieder, Software.Solutions.ForYou.at ([Imprint](https://software.solutions.foryou.at/impressum/)), email: office@software.solutions.foryou.at
+Controller: Carsten Rieder, Software.Solutions.ForYou.at, Fischlstraße 61, 9020 Klagenfurt, Austria. You’ll find the email address and other ways to contact us in the [imprint](https://software.solutions.foryou.at/impressum/).
 
 **The add-on does not collect, send or share any data with us or with third parties.** It has no analytics, no telemetry and no external services of its own. We do not process the personal data you handle with the add-on (for example sender addresses in your mail); if you use it for work, you are responsible for that processing yourself.
 
@@ -47,4 +47,4 @@ Only if you configure the optional ISPConfig feature, and only to **the ISPConfi
 The add-on is downloaded from GitHub (Microsoft, USA), and Thunderbird regularly fetches the update information from GitHub (`raw.githubusercontent.com`). GitHub receives your IP address in the process; GitHub's privacy statement applies, including its rules on transfers to the USA (among others the EU-US Data Privacy Framework). The add-on itself transmits no data in doing so.
 
 ## Contact and your rights
-If you write to us, we process your message and email address to reply (Art. 6(1)(b) or (f) GDPR) and delete them when the request is dealt with and no retention duty applies. **Posts in public GitHub issues are visible to everyone; please do not include personal data there.** You have the rights under Art. 15–21 GDPR (access, rectification, erasure, restriction, portability, objection) to the extent we hold data about you; write to the email address above. Complaints: the Austrian Data Protection Authority, www.dsb.gv.at. The website itself is covered by the [website privacy policy](https://software.solutions.foryou.at/datenschutz/).
+If you write to us, we process your message and email address to reply (Art. 6(1)(b) or (f) GDPR) and delete them when the request is dealt with and no retention duty applies. **Posts in public GitHub issues are visible to everyone; please do not include personal data there.** You have the rights under Art. 15–21 GDPR (access, rectification, erasure, restriction, portability, objection) to the extent we hold data about you. To do so, write to us at the postal address above or to the email address given in the [imprint](https://software.solutions.foryou.at/impressum/). Complaints: the Austrian Data Protection Authority, www.dsb.gv.at. The website itself is covered by the [website privacy policy](https://software.solutions.foryou.at/datenschutz/).
