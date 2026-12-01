@@ -25,7 +25,7 @@
         {
           "version": "2.1.9",
           "update_link": "https://github.com/crieder/blacklist-tools/releases/download/v2.1.9/blacklist-tools-2.1.9.xpi",
-          "update_hash": "sha256:405eb60a6e1ec49ade112237d8d3ae88dbb6cc57eb6ff82b09da34e3adf08cd0",
+          "update_hash": "sha256:21856199eddb440106a2a675761b25b0c683dcd4fb7239b3dfd73a05be13468f",
           "applications": {
             "gecko": {
               "strict_min_version": "128.0"
