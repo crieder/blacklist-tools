@@ -17,8 +17,8 @@
     }
   },
   "icons": {
-    "32": "icons/spam.svg",
-    "64": "icons/spam.svg"
+    "32": "icons/blacklist-tools-logo.svg",
+    "64": "icons/blacklist-tools-logo.svg"
   },
   "background": {
     "scripts": [
