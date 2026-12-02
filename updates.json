@@ -21,6 +21,16 @@
               "strict_min_version": "128.0"
             }
           }
+        },
+        {
+          "version": "2.2.0",
+          "update_link": "https://github.com/crieder/blacklist-tools/releases/download/v2.2.0/blacklist-tools-2.2.0.xpi",
+          "update_hash": "sha256:dd927ee7b7b07d587d505be262d928eba1d88d27f08f0dbf5989d32fb00953a8",
+          "applications": {
+            "gecko": {
+              "strict_min_version": "128.0"
+            }
+          }
         }
       ]
     }
