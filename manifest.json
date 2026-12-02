@@ -17,8 +17,8 @@
     }
   },
   "icons": {
-    "32": "icons/blacklist-tools-logo.svg",
-    "64": "icons/blacklist-tools-logo.svg"
+    "48": "icons/blacklist-tools-logo.svg",
+    "96": "icons/blacklist-tools-logo.svg"
   },
   "background": {
     "scripts": [
